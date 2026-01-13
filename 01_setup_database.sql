@@ -210,4 +210,8 @@ FROM employees
 LIMIT 5;
 
 SELECT 'Database setup complete! 🎉' as status;
-SELECT 'You can now proceed to lesson 02_basic_select.sql' as next_step; 
+SELECT 'You can now proceed to lesson 02_basic_select.sql' as next_step;
+
+SELECT * FROM employees;
+INSERT INTO employees (employee_id, first_name, last_name, email, hire_date, department_id, manager_id, job_title, phone) VALUES
+    (22, 'Kanan', 'Shukurzade', 'kanan.shukurzade@company.com', '2025-01-01', 6, NULL, 'İT Support', Null);
